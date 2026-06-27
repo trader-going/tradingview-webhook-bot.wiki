@@ -11,10 +11,6 @@ GoingBot은 TradingView Alert 웹훅을 받아 거래소 주문을 실행하는 
 - [[API 키와 보안]]
 - [[문제 해결]]
 
-## 운영 문서
-
-- [[릴리즈 운영]]
-
 ## 빠른 링크
 
 - [최신 버전 다운로드](https://github.com/trader-going/tradingview-webhook-bot/releases/latest)
