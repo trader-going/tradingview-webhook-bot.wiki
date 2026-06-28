@@ -103,6 +103,8 @@ https://abc-123.ngrok-free.app/webhook
 
 [`{{strategy.order.alert_message}}`](용어-정리#strategyorderalert_message)는 직접 JSON을 손으로 붙여넣지 않게 해 주는 치환 문구입니다. 예제 Pine Script가 주문마다 필요한 JSON을 만들어서 이 문구 자리에 넣어 보냅니다.
 
+> ✅ **웹훅 Secret은 이 Message 칸에 넣는 게 아닙니다.** Secret은 2단계에서 전략 설정(톱니 ⚙)의 **`Webhook Secret` 입력값**에 한 번만 넣습니다. 그러면 예제 Pine Script가 그 값을 자동으로 payload의 `"secret"` 자리에 넣어 보냅니다. 그래서 Alert의 Message 칸에는 `{{strategy.order.alert_message}}`만 있고 **여기에 secret이 보이지 않는 게 정상**입니다. (반대로 Message 칸에 secret을 직접 써넣으면 안 됩니다.)
+
 Pine Script 코드나 전략 입력값을 수정한 뒤에는 Alert를 다시 만들거나 기존 Alert 설정을 다시 저장하세요. 기존 Alert가 수정 전 입력값으로 계속 동작한다고 생각하고 확인하는 편이 안전합니다.
 
 > ℹ️ 테스트 단계에서는 작은 수량(`Entry Qty: 10USDT` 등)으로 시작하세요. 진짜 주문이 나가므로, 처음에는 소액으로 흐름만 확인하는 것이 안전합니다.
